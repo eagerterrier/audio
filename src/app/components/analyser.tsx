@@ -33,8 +33,6 @@ const useMeydaAnalyser = () => {
         featureExtractors: ['chroma'],
         callback: chroma => {
           const featuress = [...chroma.chroma.slice(9, 12), ...chroma.chroma.slice(0, 9)]; // Start from A with pitch classes
-          console.log(featuress)
-          console.log(chroma)
           setFeatures(featuress)
         },
       })
